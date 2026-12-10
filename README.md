@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **Artificial Intelligence, LLM, LIM**
 
-- 👨‍💻 All of my projects are available at [https://tejaspawar.netlify.app/](https://tejaspawar.netlify.app/)
+- 
 
 - 💬 Ask me about **Data Science**
 
