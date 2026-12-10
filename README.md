@@ -1,59 +1,100 @@
-<h1 align="center">Hi, I'm Tejas Pawar 👋</h1> <p align="center"> <b>AI Engineer · Educational Software Engineer @ University of Delaware</b><br/> I build production AI systems: LLM apps, vision-language pipelines, and the reliability layer around them. </p> <p align="center"> <a href="mailto:tejasp@udel.edu"><img src="https://img.shields.io/badge/Email-tejasp%40udel.edu-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Tejas%20Pawar-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://pypi.org/project/genruntime/"><img src="https://img.shields.io/badge/PyPI-genruntime-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI"/></a> <img src="https://img.shields.io/badge/Location-Newark%2C%20DE-555?style=flat&logo=googlemaps&logoColor=white" alt="Location"/> </p>
-🧑‍💻 About me
-🎓 M.S. in Data Science, University of Delaware, with an undergraduate background in Electronics & Telecommunications Engineering
-🏛️ Educational Software Engineer in Academic Technology Services (ATS) at UD, where I build AI tools that make university teaching more accessible
-🛠️ I'm a builder at heart. I like turning an idea into a deployed, tested, observable system that people actually use
-🔭 Currently focused on Applied AI engineering: LLM evaluation, RAG and agents, and serving models reliably in production
-🏆 Best Poster Award, DARWIN Symposium (federated learning research). Presented at consecutive East Coast AI conferences
-💼 Open to Applied AI / ML Engineer / Software Engineer roles
-🚀 Featured work
-🎧 SceneScribe — AI audio description for lecture videos
+<div align="center">
 
-Accessibility · Vision-language models · Higher ed
+# Tejas Pawar
 
-An AI-powered system that automatically generates audio descriptions of lecture videos for blind and low-vision students, helping universities meet ADA Title II / WCAG 2.1 AA requirements.
+<a href="https://github.com/tejaspawar12">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=2F81F7&center=true&vCenter=true&width=600&lines=AI+Engineer+%40+University+of+Delaware;Building+production+LLM+systems;Accessibility+%C2%B7+Evals+%C2%B7+Reliable+inference" alt="Typing intro" />
+</a>
 
-Built in-house at the University of Delaware as an alternative to vendor quotes of roughly $1M
-Covers both the existing lecture library and every new lecture, with human review before students hear a description
-Designed to be self-hosted by each institution, so lecture content stays on the university's own servers
-Selected for UD's commercialization pathway and backed by university leadership
+<p>
+  <a href="mailto:tejasp@udel.edu"><img src="https://img.shields.io/badge/Email-tejasp@udel.edu-0d1117?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0d1117?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://pypi.org/project/genruntime/"><img src="https://img.shields.io/badge/PyPI-genruntime-0d1117?style=for-the-badge&logo=pypi&logoColor=white" /></a>
+</p>
 
-<sub>Source code is private. An invention disclosure is in progress with UD's Office of Economic Innovation & Partnerships.</sub>
+</div>
 
-⚙️ GenRuntime — reliable LLM inference layer
+---
 
-Python · FastAPI · Pydantic · Prometheus · Docker · pip install genruntime
+### About
 
-A backend layer between your app and LLM providers. Calling provider SDKs directly gives you no retries, no output validation and no visibility; GenRuntime adds all three.
+I'm an **Educational Software Engineer** in Academic Technology Services at the **University of Delaware**, where I build AI systems that make university teaching more accessible.
 
-🔁 Retries with exponential backoff on network errors, 5xx and rate limits
-✅ Schema-validated outputs: generate_structured(prompt, schema=MyModel) parses and validates JSON with Pydantic
-📊 Observability: one JSON log line per request (request ID, model, latency, tokens) and Prometheus metrics at /metrics
-🔌 Multi-provider: Anthropic Claude, OpenAI, and a mock provider for keyless testing
-🐳 One code path for both the Python library and the HTTP API (POST /generate), shipped with Docker and CI
-🧰 Tech stack
+- **M.S. in Data Science**, University of Delaware · B.E. in Electronics & Telecommunications
+- I like taking an idea all the way to a **deployed, tested, observable** system
+- **Best Poster Award**, DARWIN Symposium (federated learning) · presented at East Coast AI conferences
+- Open to **Applied AI / ML Engineer / Software Engineer** roles
 
-Languages
+---
 
-<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white"/> </p>
+### Featured Projects
 
-AI / ML
+<table>
+<tr>
+<td width="50%" valign="top">
 
-<p> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Anthropic%20Claude-191919?style=flat&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/> </p>
+#### SceneScribe
+**AI audio description for lecture videos**
 
-Backend & infrastructure
+Generates audio descriptions of lecture videos for blind and low-vision students, helping universities meet **ADA Title II / WCAG 2.1 AA**.
 
-<p> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/> </p>
-🌱 What I'm learning right now
-LLM evaluation: error analysis, golden datasets, calibrated LLM-as-judge, regression tests
-RAG and agents: retrieval, reranking, tool calling, MCP
-Inference and serving: KV cache, batching, quantization, vLLM
-System design: Designing Data-Intensive Applications, one chapter a week
-AWS: working toward the AWS Generative AI Developer certification
-📈 GitHub stats
-<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejaspawar12&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejaspawar12&layout=compact&hide_border=true" alt="Top languages"/> </p>
-📫 Let's connect
+- In-house alternative to ~$1M vendor quotes
+- Human review before students hear a description
+- Self-hosted, so content stays on campus servers
 
-I'm always happy to talk about AI in education, accessibility tech, LLM reliability, or interesting engineering problems. The fastest way to reach me is tejasp@udel.edu.
+`Vision-Language Models` `Python` `Accessibility`
 
-<p align="center"><i>"Build it, measure it, ship it."</i></p>
+<sub>Private repository · invention disclosure in progress</sub>
+
+</td>
+<td width="50%" valign="top">
+
+#### [GenRuntime](https://github.com/tejaspawar12/GenRuntime)
+**Reliable, observable LLM inference layer**
+
+A backend layer between your app and LLM providers that adds what direct SDK calls lack.
+
+- Retries with exponential backoff
+- Pydantic schema-validated outputs
+- JSON logs + Prometheus metrics
+- Claude, OpenAI and mock providers
+
+`Python` `FastAPI` `Docker` `pip install genruntime`
+
+</td>
+</tr>
+</table>
+
+---
+
+### Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,opencv,fastapi,postgres,docker,aws,linux,git,githubactions,vscode&perline=12" />
+</p>
+
+<p align="center">
+  <sub>Also: Hugging Face · Anthropic Claude API · OpenAI API · Pydantic · Prometheus · Pandas · NumPy</sub>
+</p>
+
+---
+
+### Currently Learning
+
+| Area | Focus |
+|------|-------|
+| **LLM Evaluation** | Error analysis, golden datasets, LLM-as-judge, regression tests |
+| **RAG & Agents** | Retrieval, reranking, tool calling, MCP |
+| **Inference** | KV cache, batching, quantization, vLLM |
+| **System Design** | *Designing Data-Intensive Applications* |
+| **Cloud** | AWS Generative AI Developer certification |
+
+---
+
+<div align="center">
+
+**Let's talk about AI in education, accessibility tech, or LLM reliability.**
+
+<a href="mailto:tejasp@udel.edu">tejasp@udel.edu</a>
+
+</div>
