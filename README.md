@@ -1,33 +1,59 @@
-<h1 align="center">Hi 👋, I'm Tejas Pawar</h1>
-<h3 align="center">🤖 Aspiring AI and Data Science student on a quest to unravel the mysteries of algorithms and unlock the potential of data. Passionate about leveraging machine learning to tackle real-world problems. Let's code the future together! 🚀📊 #AI #DataScience #MachineLearning</h3>
-<img align ="right" alt="Coding" width="400" src="https://i0.wp.com/www.sciencenews.org/wp-content/uploads/2023/04/040823_chatgpt_feat.gif?fit=1024%2C576&ssl=1">
+<h1 align="center">Hi, I'm Tejas Pawar 👋</h1> <p align="center"> <b>AI Engineer · Educational Software Engineer @ University of Delaware</b><br/> I build production AI systems: LLM apps, vision-language pipelines, and the reliability layer around them. </p> <p align="center"> <a href="mailto:tejasp@udel.edu"><img src="https://img.shields.io/badge/Email-tejasp%40udel.edu-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"/></a> <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Tejas%20Pawar-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://pypi.org/project/genruntime/"><img src="https://img.shields.io/badge/PyPI-genruntime-3775A9?style=flat&logo=pypi&logoColor=white" alt="PyPI"/></a> <img src="https://img.shields.io/badge/Location-Newark%2C%20DE-555?style=flat&logo=googlemaps&logoColor=white" alt="Location"/> </p>
+🧑‍💻 About me
+🎓 M.S. in Data Science, University of Delaware, with an undergraduate background in Electronics & Telecommunications Engineering
+🏛️ Educational Software Engineer in Academic Technology Services (ATS) at UD, where I build AI tools that make university teaching more accessible
+🛠️ I'm a builder at heart. I like turning an idea into a deployed, tested, observable system that people actually use
+🔭 Currently focused on Applied AI engineering: LLM evaluation, RAG and agents, and serving models reliably in production
+🏆 Best Poster Award, DARWIN Symposium (federated learning research). Presented at consecutive East Coast AI conferences
+💼 Open to Applied AI / ML Engineer / Software Engineer roles
+🚀 Featured work
+🎧 SceneScribe — AI audio description for lecture videos
 
+Accessibility · Vision-language models · Higher ed
 
-<p align="left"> <a href="https://twitter.com/tejas_pawar___" target="blank"><img src="https://img.shields.io/twitter/follow/tejas_pawar___?logo=twitter&style=for-the-badge" alt="tejas_pawar___" /></a> </p>
+An AI-powered system that automatically generates audio descriptions of lecture videos for blind and low-vision students, helping universities meet ADA Title II / WCAG 2.1 AA requirements.
 
-- 🔭 I’m currently working on **Generative AI projects**
+Built in-house at the University of Delaware as an alternative to vendor quotes of roughly $1M
+Covers both the existing lecture library and every new lecture, with human review before students hear a description
+Designed to be self-hosted by each institution, so lecture content stays on the university's own servers
+Selected for UD's commercialization pathway and backed by university leadership
 
-- 🌱 I’m currently learning **Artificial Intelligence, LLM, LIM**
+<sub>Source code is private. An invention disclosure is in progress with UD's Office of Economic Innovation & Partnerships.</sub>
 
-- 
+⚙️ GenRuntime — reliable LLM inference layer
 
-- 💬 Ask me about **Data Science**
+Python · FastAPI · Pydantic · Prometheus · Docker · pip install genruntime
 
-- 📫 How to reach me **tejasp@udel.edu**
+A backend layer between your app and LLM providers. Calling provider SDKs directly gives you no retries, no output validation and no visibility; GenRuntime adds all three.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/tejas_pawar___" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="tejas_pawar___" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pawar-tejas123" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pawar-tejas123" height="30" width="40" /></a>
-<a href="https://instagram.com/saurabh.pawar___" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="saurabh.pawar___" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/goodman's prediction" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="goodman's prediction" height="30" width="40" /></a>
-</p>
+🔁 Retries with exponential backoff on network errors, 5xx and rate limits
+✅ Schema-validated outputs: generate_structured(prompt, schema=MyModel) parses and validates JSON with Pydantic
+📊 Observability: one JSON log line per request (request ID, model, latency, tokens) and Prometheus metrics at /metrics
+🔌 Multi-provider: Anthropic Claude, OpenAI, and a mock provider for keyless testing
+🐳 One code path for both the Python library and the HTTP API (POST /generate), shipped with Docker and CI
+🧰 Tech stack
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://d3js.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/d3js/d3js-original.svg" alt="d3js" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+Languages
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=tejaspawar12&show_icons=true&locale=en&layout=compact" alt="tejaspawar12" /></p>
+<p> <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black"/> <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white"/> </p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=tejaspawar12&show_icons=true&locale=en" alt="tejaspawar12" /></p>
+AI / ML
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=tejaspawar12&" alt="tejaspawar12" /></p>
+<p> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white"/> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white"/> <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white"/> <img src="https://img.shields.io/badge/Anthropic%20Claude-191919?style=flat&logo=anthropic&logoColor=white"/> <img src="https://img.shields.io/badge/OpenAI-412991?style=flat&logo=openai&logoColor=white"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white"/> </p>
+
+Backend & infrastructure
+
+<p> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat&logo=pydantic&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white"/> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white"/> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=githubactions&logoColor=white"/> </p>
+🌱 What I'm learning right now
+LLM evaluation: error analysis, golden datasets, calibrated LLM-as-judge, regression tests
+RAG and agents: retrieval, reranking, tool calling, MCP
+Inference and serving: KV cache, batching, quantization, vLLM
+System design: Designing Data-Intensive Applications, one chapter a week
+AWS: working toward the AWS Generative AI Developer certification
+📈 GitHub stats
+<p align="center"> <img height="165" src="https://github-readme-stats.vercel.app/api?username=tejaspawar12&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats"/> <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=tejaspawar12&layout=compact&hide_border=true" alt="Top languages"/> </p>
+📫 Let's connect
+
+I'm always happy to talk about AI in education, accessibility tech, LLM reliability, or interesting engineering problems. The fastest way to reach me is tejasp@udel.edu.
+
+<p align="center"><i>"Build it, measure it, ship it."</i></p>
